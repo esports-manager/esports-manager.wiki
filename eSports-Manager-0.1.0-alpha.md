@@ -1,5 +1,3 @@
-# eSports Manager 0.1.0-alpha
-
 ## About this release
 
 This is the first release of eSports Manager, tagged as an _alpha_ version. This means that the game is not fully-featured, it is not battle tested, it **_will_** be full of bugs, and it does not represent the final product, it only serves the purpose of testing the ideas, see what works, what can be improved and **how** can we improve in these features.
